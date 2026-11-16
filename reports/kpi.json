@@ -1,107 +1,107 @@
 {
-  "nb_pannes": 1117,
-  "delai_moyen_declaration_h": 18.1674,
-  "part_declarations_tardives": 0.1173,
-  "mttr_h": 6.0332,
-  "mtbf_moyen_h": 2355.5019,
-  "disponibilite_moyenne": 0.9957,
-  "disponibilite_min": 0.9787,
+  "nb_pannes": 1746,
+  "delai_moyen_declaration_h": 19.5349,
+  "part_declarations_tardives": 0.1271,
+  "mttr_h": 5.5467,
+  "mtbf_moyen_h": 2351.0465,
+  "disponibilite_moyenne": 0.9958,
+  "disponibilite_min": 0.9735,
   "par_source": {
     "excel": {
-      "n": 1117,
-      "part_tardives": 0.1173
+      "n": 1746,
+      "part_tardives": 0.1271
     }
   },
   "par_piece": [
     {
       "piece": "Roulement",
-      "nb_pannes": 198,
-      "pannes_par_mois": 11.0318,
-      "mttr_h": 6.1793
-    },
-    {
-      "piece": "Courroie",
-      "nb_pannes": 174,
-      "pannes_par_mois": 9.6946,
-      "mttr_h": 7.3282
-    },
-    {
-      "piece": "Joint",
-      "nb_pannes": 137,
-      "pannes_par_mois": 7.6331,
-      "mttr_h": 6.6679
-    },
-    {
-      "piece": "Filtre",
-      "nb_pannes": 135,
-      "pannes_par_mois": 7.5217,
-      "mttr_h": 5.0881
-    },
-    {
-      "piece": "Garniture mécanique",
-      "nb_pannes": 85,
-      "pannes_par_mois": 4.7359,
-      "mttr_h": 4.2918
-    },
-    {
-      "piece": "Rouleau",
-      "nb_pannes": 75,
-      "pannes_par_mois": 4.1787,
-      "mttr_h": 4.508
-    },
-    {
-      "piece": "Frein",
-      "nb_pannes": 57,
-      "pannes_par_mois": 3.1758,
-      "mttr_h": 7.1772
-    },
-    {
-      "piece": "Capteur de pression",
-      "nb_pannes": 56,
-      "pannes_par_mois": 3.1201,
-      "mttr_h": 5.3054
-    },
-    {
-      "piece": "Vérin hydraulique",
-      "nb_pannes": 48,
-      "pannes_par_mois": 2.6744,
-      "mttr_h": 6.1229
-    },
-    {
-      "piece": "Câble",
-      "nb_pannes": 39,
-      "pannes_par_mois": 2.1729,
+      "nb_pannes": 346,
+      "pannes_par_mois": 19.2837,
       "mttr_h": 5.2205
     },
     {
-      "piece": "Clapet",
-      "nb_pannes": 32,
-      "pannes_par_mois": 1.7829,
-      "mttr_h": 7.7469
+      "piece": "Courroie",
+      "nb_pannes": 294,
+      "pannes_par_mois": 16.3856,
+      "mttr_h": 5.6612
     },
     {
-      "piece": "Moteur",
-      "nb_pannes": 26,
-      "pannes_par_mois": 1.4486,
-      "mttr_h": 5.0923
+      "piece": "Filtre",
+      "nb_pannes": 249,
+      "pannes_par_mois": 13.8776,
+      "mttr_h": 5.7446
+    },
+    {
+      "piece": "Joint",
+      "nb_pannes": 191,
+      "pannes_par_mois": 10.645,
+      "mttr_h": 5.7016
+    },
+    {
+      "piece": "Garniture mécanique",
+      "nb_pannes": 110,
+      "pannes_par_mois": 6.1307,
+      "mttr_h": 6.1627
+    },
+    {
+      "piece": "Rouleau",
+      "nb_pannes": 99,
+      "pannes_par_mois": 5.5176,
+      "mttr_h": 4.8182
+    },
+    {
+      "piece": "Capteur de pression",
+      "nb_pannes": 79,
+      "pannes_par_mois": 4.4029,
+      "mttr_h": 4.3873
+    },
+    {
+      "piece": "Frein",
+      "nb_pannes": 75,
+      "pannes_par_mois": 4.18,
+      "mttr_h": 5.852
+    },
+    {
+      "piece": "Vérin hydraulique",
+      "nb_pannes": 67,
+      "pannes_par_mois": 3.7341,
+      "mttr_h": 5.1642
+    },
+    {
+      "piece": "Clapet",
+      "nb_pannes": 59,
+      "pannes_par_mois": 3.2883,
+      "mttr_h": 5.5085
+    },
+    {
+      "piece": "Câble",
+      "nb_pannes": 55,
+      "pannes_par_mois": 3.0653,
+      "mttr_h": 7.1891
     },
     {
       "piece": "Pompe hydraulique",
-      "nb_pannes": 25,
-      "pannes_par_mois": 1.3929,
-      "mttr_h": 7.96
+      "nb_pannes": 41,
+      "pannes_par_mois": 2.2851,
+      "mttr_h": 4.7341
+    },
+    {
+      "piece": "Moteur",
+      "nb_pannes": 34,
+      "pannes_par_mois": 1.8949,
+      "mttr_h": 6.8176
     },
     {
       "piece": "Moteur de levage",
-      "nb_pannes": 18,
-      "pannes_par_mois": 1.0029,
-      "mttr_h": 5.1556
+      "nb_pannes": 26,
+      "pannes_par_mois": 1.4491,
+      "mttr_h": 5.6154
     },
     {
       "piece": "Turbine",
-      "nb_pannes": 12,
-      "pannes_par_mois": 0.6686,
-      "mttr_h": 5.1167
+      "nb_pannes": 21,
+      "pannes_par_mois": 1.1704,
+      "mttr_h": 5.5095
     }
   ]
 }

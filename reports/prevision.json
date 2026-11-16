@@ -20,412 +20,412 @@
       "2025-04-01",
       "2025-05-01"
     ],
-    "train_rows": 4320,
-    "test_rows": 2160,
-    "train_positive_rate": 0.1387,
-    "test_positive_rate": 0.1352,
+    "train_rows": 6480,
+    "test_rows": 3240,
+    "train_positive_rate": 0.1392,
+    "test_positive_rate": 0.1509,
     "horizon_days": 30,
     "k_inspections_per_month": 20,
-    "machine_parts": 432
+    "machine_parts": 648
   },
   "models": {
     "taux_flotte": {
-      "auc": 0.6603,
-      "pr_auc": 0.2097,
-      "brier": 0.11226,
+      "auc": 0.68,
+      "pr_auc": 0.2633,
+      "brier": 0.12122,
       "auc_ci95": [
-        0.6344,
-        0.6929
+        0.6573,
+        0.7016
       ],
       "top20_per_month": {
-        "precision": 0.23,
-        "recall": 0.0788,
-        "failures_caught": 23,
-        "failures_total": 292,
+        "precision": 0.38,
+        "recall": 0.0777,
+        "failures_caught": 38,
+        "failures_total": 489,
         "inspections": 100
       },
       "spare_parts": {
-        "mae_per_part_month": 1.3257,
-        "total_predicted": 281.3,
-        "total_actual": 292
+        "mae_per_part_month": 1.7915,
+        "total_predicted": 425.7,
+        "total_actual": 489
       },
       "calibration": [
         {
-          "predicted": 0.0404,
-          "observed": 0.0303,
-          "n": 264
+          "predicted": 0.0336,
+          "observed": 0.0505,
+          "n": 396
         },
         {
-          "predicted": 0.0577,
-          "observed": 0.0795,
-          "n": 264
+          "predicted": 0.057,
+          "observed": 0.0631,
+          "n": 396
         },
         {
-          "predicted": 0.089,
-          "observed": 0.0758,
-          "n": 264
+          "predicted": 0.0865,
+          "observed": 0.096,
+          "n": 396
         },
         {
-          "predicted": 0.1157,
-          "observed": 0.125,
-          "n": 288
+          "predicted": 0.1062,
+          "observed": 0.1204,
+          "n": 432
         },
         {
-          "predicted": 0.1361,
-          "observed": 0.1574,
-          "n": 216
+          "predicted": 0.1489,
+          "observed": 0.1818,
+          "n": 396
         },
         {
-          "predicted": 0.1508,
-          "observed": 0.1731,
-          "n": 312
+          "predicted": 0.1585,
+          "observed": 0.1616,
+          "n": 396
         },
         {
-          "predicted": 0.1831,
-          "observed": 0.1708,
-          "n": 240
+          "predicted": 0.1864,
+          "observed": 0.1944,
+          "n": 396
         },
         {
-          "predicted": 0.2506,
-          "observed": 0.25,
-          "n": 312
+          "predicted": 0.2642,
+          "observed": 0.3264,
+          "n": 432
         }
       ]
     },
     "taux_machine": {
-      "auc": 0.6867,
-      "pr_auc": 0.2723,
-      "brier": 0.10979,
+      "auc": 0.682,
+      "pr_auc": 0.3081,
+      "brier": 0.12014,
       "auc_ci95": [
-        0.6584,
-        0.714
+        0.6565,
+        0.7046
       ],
       "gain_vs_taux_flotte_ci95": [
-        -0.0014,
-        0.0491
+        -0.0168,
+        0.019
       ],
       "top20_per_month": {
-        "precision": 0.39,
-        "recall": 0.1336,
-        "failures_caught": 39,
-        "failures_total": 292,
+        "precision": 0.46,
+        "recall": 0.0941,
+        "failures_caught": 46,
+        "failures_total": 489,
         "inspections": 100
       },
       "spare_parts": {
-        "mae_per_part_month": 1.3245,
-        "total_predicted": 278.0,
-        "total_actual": 292
+        "mae_per_part_month": 1.8088,
+        "total_predicted": 421.5,
+        "total_actual": 489
       },
       "calibration": [
         {
-          "predicted": 0.0226,
-          "observed": 0.0449,
-          "n": 267
+          "predicted": 0.0195,
+          "observed": 0.0528,
+          "n": 398
         },
         {
-          "predicted": 0.0555,
-          "observed": 0.0837,
-          "n": 263
+          "predicted": 0.0516,
+          "observed": 0.0835,
+          "n": 407
         },
         {
-          "predicted": 0.0774,
-          "observed": 0.0866,
-          "n": 277
+          "predicted": 0.0767,
+          "observed": 0.102,
+          "n": 402
         },
         {
-          "predicted": 0.1017,
-          "observed": 0.0824,
-          "n": 267
+          "predicted": 0.105,
+          "observed": 0.0956,
+          "n": 408
         },
         {
-          "predicted": 0.1268,
-          "observed": 0.1014,
-          "n": 276
+          "predicted": 0.1304,
+          "observed": 0.1493,
+          "n": 402
         },
         {
-          "predicted": 0.1577,
-          "observed": 0.171,
-          "n": 269
+          "predicted": 0.1596,
+          "observed": 0.1671,
+          "n": 413
         },
         {
-          "predicted": 0.1946,
-          "observed": 0.2037,
-          "n": 270
+          "predicted": 0.2029,
+          "observed": 0.2166,
+          "n": 397
         },
         {
           "predicted": 0.2908,
-          "observed": 0.3063,
-          "n": 271
+          "observed": 0.3366,
+          "n": 413
         }
       ]
     },
     "regression_logistique": {
-      "auc": 0.7227,
-      "pr_auc": 0.2922,
-      "brier": 0.10947,
+      "auc": 0.7033,
+      "pr_auc": 0.327,
+      "brier": 0.12028,
       "auc_ci95": [
-        0.6925,
-        0.7501
+        0.6761,
+        0.7298
       ],
       "gain_vs_taux_flotte_ci95": [
-        0.0249,
-        0.0935
+        -0.0026,
+        0.0473
       ],
       "top20_per_month": {
-        "precision": 0.42,
-        "recall": 0.1438,
-        "failures_caught": 42,
-        "failures_total": 292,
+        "precision": 0.53,
+        "recall": 0.1084,
+        "failures_caught": 53,
+        "failures_total": 489,
         "inspections": 100
       },
       "spare_parts": {
-        "mae_per_part_month": 1.7118,
-        "total_predicted": 219.5,
-        "total_actual": 292
+        "mae_per_part_month": 2.5495,
+        "total_predicted": 336.4,
+        "total_actual": 489
       },
       "calibration": [
         {
-          "predicted": 0.0164,
-          "observed": 0.0222,
-          "n": 270
+          "predicted": 0.0139,
+          "observed": 0.0444,
+          "n": 405
         },
         {
-          "predicted": 0.0342,
-          "observed": 0.063,
-          "n": 270
+          "predicted": 0.0297,
+          "observed": 0.0642,
+          "n": 405
         },
         {
-          "predicted": 0.0467,
-          "observed": 0.063,
-          "n": 270
+          "predicted": 0.0425,
+          "observed": 0.0914,
+          "n": 405
         },
         {
-          "predicted": 0.0613,
-          "observed": 0.0926,
-          "n": 270
+          "predicted": 0.0597,
+          "observed": 0.0963,
+          "n": 405
         },
         {
-          "predicted": 0.0823,
-          "observed": 0.1222,
-          "n": 270
+          "predicted": 0.082,
+          "observed": 0.163,
+          "n": 405
         },
         {
-          "predicted": 0.1112,
-          "observed": 0.1593,
-          "n": 270
+          "predicted": 0.1099,
+          "observed": 0.1827,
+          "n": 405
         },
         {
-          "predicted": 0.1596,
-          "observed": 0.2444,
-          "n": 270
+          "predicted": 0.1584,
+          "observed": 0.2173,
+          "n": 405
         },
         {
-          "predicted": 0.3014,
-          "observed": 0.3148,
-          "n": 270
+          "predicted": 0.3345,
+          "observed": 0.3481,
+          "n": 405
         }
       ]
     },
     "gradient_boosting": {
-      "auc": 0.7321,
-      "pr_auc": 0.331,
-      "brier": 0.10582,
+      "auc": 0.7251,
+      "pr_auc": 0.3662,
+      "brier": 0.11471,
       "auc_ci95": [
-        0.7013,
-        0.7611
+        0.6981,
+        0.7531
       ],
       "gain_vs_taux_flotte_ci95": [
-        0.0386,
-        0.0985
+        0.0171,
+        0.0726
       ],
       "top20_per_month": {
-        "precision": 0.51,
-        "recall": 0.1747,
-        "failures_caught": 51,
-        "failures_total": 292,
+        "precision": 0.58,
+        "recall": 0.1186,
+        "failures_caught": 58,
+        "failures_total": 489,
         "inspections": 100
       },
       "spare_parts": {
-        "mae_per_part_month": 1.3767,
-        "total_predicted": 326.0,
-        "total_actual": 292
+        "mae_per_part_month": 1.9747,
+        "total_predicted": 482.9,
+        "total_actual": 489
       },
       "calibration": [
         {
-          "predicted": 0.0322,
-          "observed": 0.0372,
-          "n": 269
+          "predicted": 0.0498,
+          "observed": 0.0471,
+          "n": 403
         },
         {
-          "predicted": 0.0637,
-          "observed": 0.0259,
-          "n": 270
+          "predicted": 0.0847,
+          "observed": 0.0594,
+          "n": 387
         },
         {
-          "predicted": 0.0832,
-          "observed": 0.0755,
-          "n": 265
+          "predicted": 0.1053,
+          "observed": 0.0736,
+          "n": 394
         },
         {
-          "predicted": 0.1029,
-          "observed": 0.1014,
-          "n": 276
+          "predicted": 0.1215,
+          "observed": 0.089,
+          "n": 326
         },
         {
-          "predicted": 0.1277,
-          "observed": 0.1185,
-          "n": 270
+          "predicted": 0.1341,
+          "observed": 0.1345,
+          "n": 513
         },
         {
-          "predicted": 0.1663,
-          "observed": 0.1604,
-          "n": 268
+          "predicted": 0.1553,
+          "observed": 0.1818,
+          "n": 407
         },
         {
-          "predicted": 0.2343,
-          "observed": 0.2059,
-          "n": 272
+          "predicted": 0.1911,
+          "observed": 0.2159,
+          "n": 403
         },
         {
-          "predicted": 0.396,
-          "observed": 0.3556,
-          "n": 270
+          "predicted": 0.3437,
+          "observed": 0.3907,
+          "n": 407
         }
       ]
     }
   },
   "feature_effects": {
-    "taux_piece_flotte": 0.1154,
-    "jours_depuis_derniere": 0.0665,
-    "n_machine_365": 0.0652,
-    "age_machine": 0.0191,
-    "n_piece_365": 0.012,
-    "n_machine_90": 0.0115,
-    "piece": 0.0111,
-    "type": 0.007,
-    "site": 0.004,
-    "jamais_vue": 0.0005,
-    "jours_historique": 0.0
+    "taux_piece_flotte": 0.1048,
+    "jours_depuis_derniere": 0.0713,
+    "n_machine_365": 0.0385,
+    "n_piece_365": 0.0057,
+    "piece": 0.0053,
+    "type": 0.0019,
+    "jamais_vue": 0.0014,
+    "site": 0.0009,
+    "n_machine_90": 0.0006,
+    "jours_historique": 0.0,
+    "age_machine": -0.0017
   },
   "current_risk_top10": [
     {
-      "equipement": "CNV-008",
-      "type": "Convoyeur",
-      "site": "Casablanca",
-      "piece": "Roulement",
-      "jours_depuis_derniere": 55.0,
-      "jamais_vue": 0,
-      "n_piece_365": 4,
-      "proba_30j": 0.6777172168477825,
-      "proba_taux_flotte": 0.13999981025785324,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "CMP-013",
-      "type": "Compresseur",
-      "site": "Mohammedia",
-      "piece": "Filtre",
-      "jours_depuis_derniere": 29.0,
-      "jamais_vue": 0,
-      "n_piece_365": 7,
-      "proba_30j": 0.5523078454487249,
-      "proba_taux_flotte": 0.2654527192337517,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "CNV-022",
-      "type": "Convoyeur",
-      "site": "Jorf Lasfar",
-      "piece": "Courroie",
-      "jours_depuis_derniere": 111.0,
-      "jamais_vue": 0,
-      "n_piece_365": 4,
-      "proba_30j": 0.5047588624000584,
-      "proba_taux_flotte": 0.1802957710417571,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "CNV-022",
-      "type": "Convoyeur",
-      "site": "Jorf Lasfar",
-      "piece": "Roulement",
-      "jours_depuis_derniere": 58.0,
-      "jamais_vue": 0,
-      "n_piece_365": 6,
-      "proba_30j": 0.4984230179821604,
-      "proba_taux_flotte": 0.13999981025785324,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "PRS-020",
+      "equipement": "PRS-027",
       "type": "Presse hydraulique",
       "site": "Jorf Lasfar",
       "piece": "Joint",
-      "jours_depuis_derniere": 90.0,
-      "jamais_vue": 0,
-      "n_piece_365": 6,
-      "proba_30j": 0.48733725961260194,
-      "proba_taux_flotte": 0.2688022222207884,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "PRS-016",
-      "type": "Presse hydraulique",
-      "site": "Mohammedia",
-      "piece": "Joint",
-      "jours_depuis_derniere": 96.0,
-      "jamais_vue": 0,
-      "n_piece_365": 6,
-      "proba_30j": 0.4795995519948317,
-      "proba_taux_flotte": 0.2688022222207884,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "CMP-023",
-      "type": "Compresseur",
-      "site": "Jorf Lasfar",
-      "piece": "Filtre",
-      "jours_depuis_derniere": 67.0,
-      "jamais_vue": 0,
-      "n_piece_365": 4,
-      "proba_30j": 0.4702686139725277,
-      "proba_taux_flotte": 0.2654527192337517,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "PRS-011",
-      "type": "Presse hydraulique",
-      "site": "Mohammedia",
-      "piece": "Joint",
-      "jours_depuis_derniere": 75.0,
-      "jamais_vue": 0,
-      "n_piece_365": 7,
-      "proba_30j": 0.4540598227637366,
-      "proba_taux_flotte": 0.2688022222207884,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "CMP-006",
-      "type": "Compresseur",
-      "site": "Casablanca",
-      "piece": "Filtre",
-      "jours_depuis_derniere": 21.0,
-      "jamais_vue": 0,
-      "n_piece_365": 6,
-      "proba_30j": 0.4489387471058974,
-      "proba_taux_flotte": 0.2654527192337517,
-      "calcule_le": "2025-07-01"
-    },
-    {
-      "equipement": "PRS-001",
-      "type": "Presse hydraulique",
-      "site": "Casablanca",
-      "piece": "Joint",
-      "jours_depuis_derniere": 77.0,
+      "jours_depuis_derniere": 65.0,
       "jamais_vue": 0,
       "n_piece_365": 10,
-      "proba_30j": 0.43440865889751146,
-      "proba_taux_flotte": 0.2688022222207884,
+      "proba_30j": 0.9218181818181819,
+      "proba_taux_flotte": 0.2524702005895266,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-036",
+      "type": "Compresseur",
+      "site": "Jorf Lasfar",
+      "piece": "Filtre",
+      "jours_depuis_derniere": 40.0,
+      "jamais_vue": 0,
+      "n_piece_365": 7,
+      "proba_30j": 0.8946362987160091,
+      "proba_taux_flotte": 0.3156883693282475,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-001",
+      "type": "Compresseur",
+      "site": "Casablanca",
+      "piece": "Filtre",
+      "jours_depuis_derniere": 23.0,
+      "jamais_vue": 0,
+      "n_piece_365": 8,
+      "proba_30j": 0.8333333333333334,
+      "proba_taux_flotte": 0.3156883693282475,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-034",
+      "type": "Compresseur",
+      "site": "Jorf Lasfar",
+      "piece": "Filtre",
+      "jours_depuis_derniere": 54.0,
+      "jamais_vue": 0,
+      "n_piece_365": 5,
+      "proba_30j": 0.8333333333333334,
+      "proba_taux_flotte": 0.3156883693282475,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-003",
+      "type": "Compresseur",
+      "site": "Casablanca",
+      "piece": "Filtre",
+      "jours_depuis_derniere": 12.0,
+      "jamais_vue": 0,
+      "n_piece_365": 16,
+      "proba_30j": 0.8270813397129186,
+      "proba_taux_flotte": 0.3156883693282475,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "PRS-005",
+      "type": "Presse hydraulique",
+      "site": "Casablanca",
+      "piece": "Joint",
+      "jours_depuis_derniere": 37.0,
+      "jamais_vue": 0,
+      "n_piece_365": 7,
+      "proba_30j": 0.7983333333333333,
+      "proba_taux_flotte": 0.2524702005895266,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-003",
+      "type": "Compresseur",
+      "site": "Casablanca",
+      "piece": "Roulement",
+      "jours_depuis_derniere": 28.0,
+      "jamais_vue": 0,
+      "n_piece_365": 9,
+      "proba_30j": 0.7785964912280702,
+      "proba_taux_flotte": 0.16113531801556924,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-005",
+      "type": "Compresseur",
+      "site": "Casablanca",
+      "piece": "Filtre",
+      "jours_depuis_derniere": 61.0,
+      "jamais_vue": 0,
+      "n_piece_365": 6,
+      "proba_30j": 0.775,
+      "proba_taux_flotte": 0.3156883693282475,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-008",
+      "type": "Compresseur",
+      "site": "Casablanca",
+      "piece": "Filtre",
+      "jours_depuis_derniere": 27.0,
+      "jamais_vue": 0,
+      "n_piece_365": 6,
+      "proba_30j": 0.7304913700647679,
+      "proba_taux_flotte": 0.3156883693282475,
+      "calcule_le": "2025-07-01"
+    },
+    {
+      "equipement": "CMP-019",
+      "type": "Compresseur",
+      "site": "Mohammedia",
+      "piece": "Filtre",
+      "jours_depuis_derniere": 77.0,
+      "jamais_vue": 0,
+      "n_piece_365": 8,
+      "proba_30j": 0.7146124031007752,
+      "proba_taux_flotte": 0.3156883693282475,
       "calcule_le": "2025-07-01"
     }
   ]

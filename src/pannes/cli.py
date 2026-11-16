@@ -125,7 +125,7 @@ def main(argv: list[str] | None = None) -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("generate", "run"):
         p = sub.add_parser(name)
-        p.add_argument("--per-type-site", type=int, default=8,
+        p.add_argument("--per-type-site", type=int, default=12,
                        help="machines per equipment type and site (5 types x 3 sites)")
         p.add_argument("--seed", type=int, default=SEED)
     for name in ("load", "kpi", "ddl", "predict"):
